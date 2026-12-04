@@ -8,15 +8,9 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-green-400: oklch(79.2% 0.209 151.711);
-    --color-gray-300: oklch(87.2% 0.01 258.338);
-    --color-gray-400: oklch(70.7% 0.022 261.325);
-    --color-gray-500: oklch(55.1% 0.027 264.364);
-    --color-gray-800: oklch(27.8% 0.033 256.848);
-    --color-black: #000;
-    --color-white: #fff;
+    --color-red-400: oklch(70.4% 0.191 22.216);
+    --color-blue-500: oklch(62.3% 0.214 259.815);
     --spacing: 0.25rem;
-    --radius-2xl: 1rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
   }
@@ -170,38 +164,14 @@
   }
 }
 @layer utilities {
-  .m-0 {
-    margin: 0px;
-  }
-  .m-2 {
-    margin: calc(var(--spacing) * 2);
-  }
   .m-4 {
     margin: calc(var(--spacing) * 4);
   }
-  .m-auto {
-    margin: auto;
-  }
-  .flex {
-    display: flex;
+  .my-4 {
+    margin-block: calc(var(--spacing) * 4);
   }
   .table {
     display: table;
-  }
-  .w-1 {
-    width: var(--spacing);
-  }
-  .w-1\/2 {
-    width: calc(1 / 2 * 100%);
-  }
-  .w-10 {
-    width: calc(var(--spacing) * 10);
-  }
-  .w-11 {
-    width: calc(var(--spacing) * 11);
-  }
-  .w-auto {
-    width: auto;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -209,47 +179,19 @@
   .resize {
     resize: both;
   }
-  .justify-center {
-    justify-content: center;
-  }
-  :where(.space-x-4 > :not(:last-child)) {
-    --tw-space-x-reverse: 0;
-    margin-inline-start: calc(calc(var(--spacing) * 4) * var(--tw-space-x-reverse));
-    margin-inline-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-x-reverse)));
-  }
-  .rounded-2xl {
-    border-radius: var(--radius-2xl);
-  }
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
-  .bg-gray-300 {
-    background-color: var(--color-gray-300);
+  .border-4 {
+    border-style: var(--tw-border-style);
+    border-width: 4px;
   }
-  .bg-gray-500 {
-    background-color: var(--color-gray-500);
+  .border-red-400 {
+    border-color: var(--color-red-400);
   }
-  .bg-gray-800 {
-    background-color: var(--color-gray-800);
-  }
-  .bg-green-400 {
-    background-color: var(--color-green-400);
-  }
-  .p-4 {
-    padding: calc(var(--spacing) * 4);
-  }
-  .px-4 {
-    padding-inline: calc(var(--spacing) * 4);
-  }
-  .text-center {
-    text-align: center;
-  }
-  .text-right {
-    text-align: right;
-  }
-  .text-white {
-    color: var(--color-white);
+  .bg-blue-500 {
+    background-color: var(--color-blue-500);
   }
   .underline {
     text-decoration-line: underline;
@@ -258,28 +200,6 @@
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
   }
-  :is(.\*\:flex > *) {
-    display: flex;
-  }
-  @media (hover: hover) {
-    .hover\:bg-white:hover {
-      background-color: var(--color-white);
-    }
-    .hover\:text-black:hover {
-      color: var(--color-black);
-    }
-    .hover\:text-gray-400:hover {
-      color: var(--color-gray-400);
-    }
-  }
-  .\[\&\>\*\]\:flex > * {
-    display: flex;
-  }
-}
-@property --tw-space-x-reverse {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0;
 }
 @property --tw-border-style {
   syntax: "*";
@@ -294,7 +214,6 @@
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
-      --tw-space-x-reverse: 0;
       --tw-border-style: solid;
       --tw-outline-style: solid;
     }
